@@ -1,0 +1,80 @@
+/* Hallmark tokens · theme: Console, graphite colourway · shared scale */
+:root {
+  color-scheme: dark;
+
+  --color-paper: oklch(17% 0.008 250);
+  --color-paper-2: oklch(21% 0.009 250);
+  --color-paper-3: oklch(13.5% 0.007 250);
+  --color-ink: oklch(95% 0.005 250);
+  --color-ink-2: oklch(83% 0.008 250);
+  --color-muted: oklch(71% 0.01 250);
+  --color-rule: oklch(31% 0.01 250);
+  --color-rule-2: oklch(42% 0.012 250);
+  --color-accent: oklch(82% 0.15 80);
+  --color-accent-hover: oklch(87% 0.13 82);
+  --color-accent-ink: oklch(18% 0.04 75);
+  --color-accent-soft: oklch(29% 0.05 80);
+  --color-focus: oklch(82% 0.15 80);
+  --color-cool: oklch(77% 0.12 245);
+  --color-cool-soft: oklch(29% 0.05 245);
+  --color-ok: oklch(76% 0.15 150);
+  --color-ok-soft: oklch(24.5% 0.03 150);
+  --color-bad: oklch(70% 0.17 25);
+  --color-bad-soft: oklch(24.5% 0.035 25);
+  --color-frame: oklch(95% 0.005 250 / 0.1);
+  --color-select: oklch(82% 0.15 80 / 0.25);
+
+  --font-display: "Host Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-display);
+  --font-outlier: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+
+  --radius-card: 10px;
+  --radius-pill: 6px;
+  --radius-chip: 4px;
+  --rule-hair: 1px;
+  --tracking-display: -0.03em;
+  --display-weight: 500;
+
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+  --section-gap-s: 120px;
+  --section-gap: 144px;
+  --section-gap-l: 176px;
+
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-body: 1.0625rem;
+  --text-lead: 1.3125rem;
+  --text-title: 1.5625rem;
+  --text-figure: clamp(1.5rem, 1.1rem + 0.9vw, 2rem);
+  --text-section: clamp(2.25rem, 1.2rem + 2.6vw, 3.25rem);
+  --text-display-s: clamp(2.5rem, 1.3rem + 3.3vw, 3.75rem);
+  --text-display: clamp(2.75rem, 1.5rem + 3.5vw, 4.25rem);
+  --text-contact: clamp(1.5rem, 0.6rem + 4.5vw, 3.75rem);
+  --text-reading: clamp(4rem, 2rem + 5.6vw, 7rem);
+  --text-reading-l: clamp(5rem, 2rem + 9vw, 11rem);
+
+  --container: 1440px;
+  --gutter: clamp(16px, 4.5vw, 64px);
+  --gap-columns: 32px;
+  --nav-h: 72px;
+
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --z-raised: 10;
+  --z-sticky-nav: 300;
+  --z-toast: 500;
+}

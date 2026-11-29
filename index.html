@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hudson Reed</title>
+  <meta name="description" content="What Hudson Reed has built and shipped with Claude Code: Tallyring, an outbound engine for his family’s IT company, Vinstead and SteadySetup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Host+Grotesk:wght@400;500&display=swap">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__in">
+      <a class="wordmark" href="./" aria-label="Hudson Reed, top of page">Hudson Reed</a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li class="nav__opt"><a href="https://github.com/VitalLandscaping">GitHub</a></li>
+          <li><a class="btn btn--sm" href="mailto:hudsonzreed@outlook.com">Email me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-h">What I’ve built with Claude Code</h1>
+          <p class="lead">I’m a Business Management student at the University of Arizona (Eller).</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="mailto:hudsonzreed@outlook.com">Email me</a>
+            <a class="btn" href="#tallyring">See the work</a>
+          </div>
+        </div>
+
+        <figure class="record" aria-labelledby="rec-title">
+          <div class="panel">
+            <div class="record__head">
+              <span class="record__title" id="rec-title">Tallyring</span>
+              <span class="chip">Pre-pilot</span>
+            </div>
+            <p class="record__what">An AI office for small lawn-care and landscaping companies.</p>
+            <dl class="record__rows">
+              <div class="frow"><dt>Commits since Nov 9, 2026</dt><dd class="measured">1,869</dd></div>
+              <div class="frow"><dt>Tests green in three suites, <span class="nowrap">Nov 25</span></dt><dd class="measured">20,910 + 2,228 + 93</dd></div>
+              <div class="frow"><dt>Postgres tables</dt><dd class="measured">59</dd></div>
+              <div class="frow"><dt>Database routines</dt><dd class="measured">334</dd></div>
+            </dl>
+            <p class="record__foot">Built by a lead Claude session handing work to parallel subagents, each in its own git worktree.</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec sec--l" id="tallyring" aria-labelledby="tally-h">
+      <div class="container">
+        <div class="split-head">
+          <h2 id="tally-h">Nothing sends without the owner’s OK</h2>
+          <div>
+            <p class="lead">Tallyring drafts quotes and texts customers from the company’s own number, and answers calls. The owner approves the exact wording first.</p>
+            <p class="spaced"><a class="link" href="https://tallyring.com">tallyring.com</a></p>
+          </div>
+        </div>
+
+        <figure class="shot shot--wide" data-kind="product">
+          <picture>
+            <source media="(max-width: 37.5rem)" srcset="img/tallyring-home-design-phone.webp" width="758" height="668">
+            <img src="img/tallyring-home-design.webp" width="1440" height="818" loading="lazy" decoding="async"
+               alt="Tallyring owner home screen, design mockup: a morning summary over three drafts waiting for approval (a $1,240 quote with Send it, Change and Don’t send buttons, a reply about closing a gate, and a $485 invoice), beside a dark panel that tracks each request from came in to sent.">
+          </picture>
+          <figcaption>Owner home screen, a design mockup.</figcaption>
+        </figure>
+
+        <div class="facts">
+          <div class="facts__text">
+            <p class="facts__big">Postgres enforces the approval rule, along with consent, quiet hours and booking checks. The AI model, CLI and webhooks can’t write those tables directly.</p>
+            <p>A dispatcher sends texts every minute on signed single-use tickets and never retries a send.</p>
+          </div>
+          <figure class="shot shot--phone" data-kind="product">
+            <img src="img/tallyring-office-app.webp" width="390" height="844" loading="lazy" decoding="async"
+                 alt="Tallyring Office screen in the built phone app. A dark card reads: Every text to a customer waits for your OK. Below it, English and Spanish thank-you texts each wait for approval after a booking.">
+            <figcaption>The built app.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--xl" id="outbound" aria-labelledby="outbound-h">
+      <div class="container">
+        <div class="out-head">
+          <div class="headblock">
+            <h2 id="outbound-h">Outbound for Circle Twice</h2>
+            <p class="lead">Circle Twice is my family’s IT company in Seattle. The engine pitches it to local companies posting in-house IT jobs.</p>
+          </div>
+          <figure class="funnel" aria-labelledby="funnel-title">
+            <div class="panel">
+              <div class="funnel__head">
+                <span class="funnel__title" id="funnel-title">Pipeline</span>
+                <time class="funnel__date measured" datetime="2026-10-19">Snapshot, Oct 19, 2026</time>
+              </div>
+              <dl class="funnel__rows">
+                <div class="frow">
+                  <dt>Signals collected</dt>
+                  <dd class="measured">486</dd>
+                  <span class="bar" aria-hidden="true"><i style="--v: 1"></i></span>
+                </div>
+                <div class="frow">
+                  <dt>Companies surfaced</dt>
+                  <dd class="measured">215</dd>
+                  <span class="bar" aria-hidden="true"><i style="--v: 0.442"></i></span>
+                </div>
+                <div class="frow">
+                  <dt>Researched by Claude</dt>
+                  <dd class="measured">71</dd>
+                  <span class="bar" aria-hidden="true"><i style="--v: 0.146"></i></span>
+                </div>
+                <div class="frow">
+                  <dt>Kept as leads</dt>
+                  <dd class="measured">44</dd>
+                  <span class="bar" aria-hidden="true"><i style="--v: 0.091"></i></span>
+                </div>
+              </dl>
+              <p class="funnel__foot">Cold email live since <time class="measured" datetime="2026-11-20">Nov 20, 2026</time>, ramping <span class="measured">5, 8, 12</span>, then <span class="measured">15</span> a day, with auto-pause.</p>
+            </div>
+          </figure>
+        </div>
+
+        <div class="cols-4-8 out-trail">
+          <h3>How it finds leads</h3>
+          <ol class="trail">
+            <li><h4>Collect</h4><p>Free Python collectors read job boards, career pages, breach lists, licenses, permits and SBA data.</p></li>
+            <li><h4>Research</h4><p>A headless <code>claude -p</code> scout, 8 subagents a batch, finds each decision maker. No email is guessed.</p></li>
+            <li><h4>Score</h4><p>0 to 100, against an ideal-customer file.</p></li>
+            <li><h4>Buy</h4><p>Apollo contacts for new leads only, under a per-run cap.</p></li>
+          </ol>
+          <p class="trail__note">It runs unattended twice a week. <span class="measured">53</span> Python tests.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="lesson-h">
+      <div class="container lesson">
+        <h2 id="lesson-h">What I changed after version one</h2>
+        <div>
+          <div class="diff">
+            <div class="diff__row diff__row--minus">
+              <span class="diff__mark" aria-hidden="true">-</span>
+              <p><span class="diff__when">Version one</span>Claude did discovery with paid web search: about 1 real lead in 5 runs, at $3 to $8 a run.</p>
+            </div>
+            <div class="diff__row diff__row--plus">
+              <span class="diff__mark" aria-hidden="true">+</span>
+              <p><span class="diff__when">Now</span>Free public data finds the companies. Claude researches them.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--xl" id="calls" aria-labelledby="calls-h">
+      <div class="container">
+        <div class="calls">
+          <div class="headblock">
+            <h2 id="calls-h">I make the calls myself</h2>
+            <p class="lead">The one metric I set is a meeting on the owner’s calendar. I book it; my dad, Rob, owns the firm and runs it.</p>
+          </div>
+          <div class="calls__reading">
+            <p class="reading reading--person">53</p>
+            <p class="reading__cap">dials to owners and IT decision makers at 48 companies</p>
+          </div>
+        </div>
+        <ul class="tri">
+          <li><h3>Call board</h3><p>One card per lead on a claude.ai artifact, with a pitch and voicemail script.</p></li>
+          <li><h3>House rules</h3><p>Claude Code skills hold the rules every scout draft follows: openers, voicemails, front-desk lines, follow-ups.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec sec--xl" id="vinstead" aria-labelledby="vin-h">
+      <div class="container vin">
+        <div class="vin__lead">
+          <h2 id="vin-h">Vinstead</h2>
+          <p class="reading">$5,000</p>
+          <p class="reading__cap">1st place, Washington State Business Plan Competition, High School League, April 2025.</p>
+        </div>
+        <div class="vin__body">
+          <p class="lead">Photograph a yard, get a realistic redesign and plant list, then DIY it or get landscaper quotes.</p>
+          <p>Formerly VITAL, now in private testing. I ran a 7-model image bakeoff, scored for plants replaced, house intact and realism.</p>
+          <dl class="spec">
+            <div><dt>Since Jul 21, 2026</dt><dd><span class="measured">633</span> commits, <span class="measured">2,729</span> tests</dd></div>
+          </dl>
+        </div>
+
+        <article class="pro panel" aria-labelledby="pro-h">
+          <h3 id="pro-h">Vinstead Pro</h3>
+          <p>The landscaper app: render a design on a client’s yard, send a shareable proposal.</p>
+          <p>A bundle check blocks server secrets from shipping in the app.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec sec--2xl" id="steadysetup" aria-labelledby="steady-h">
+      <div class="container">
+        <div class="split-head">
+          <div class="headblock">
+            <h2 id="steady-h">SteadySetup</h2>
+            <p class="lead">I’ve set Claude up for people in person, sitting next to them. SteadySetup automates that whole process.</p>
+          </div>
+          <div>
+            <p>It has a memory system, so Claude knows the person and keeps what they’ve decided from one session to the next: a one-person version of team context.</p>
+            <dl class="spec spec--gap">
+              <div><dt>Rebuild, now</dt><dd><span class="measured">88</span> commits since Nov 28, 2026</dd></div>
+              <div><dt>First build</dt><dd><span class="measured">653</span> commits to release 0.1.4: C# WebView2, a guard hook, a voice proxy</dd></div>
+            </dl>
+          </div>
+        </div>
+        <figure class="shot shot--wide" data-kind="product">
+          <picture>
+            <source media="(max-width: 37.5rem)" srcset="img/steadysetup-accounts-phone.webp" width="900" height="385">
+            <img src="img/steadysetup-accounts.webp" width="1600" height="927" loading="lazy" decoding="async"
+               alt="SteadySetup, first build: a sidebar of setup steps with Install, Sign in, Say hello and Your browser checked off and Your accounts in progress. The chat asks to connect email and calendar one at a time, with cards for Gmail or Outlook and Google or Outlook calendar.">
+          </picture>
+          <figcaption>The first build, at the accounts step.</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <section class="sec sec--l" id="team" aria-labelledby="team-h">
+      <div class="container cols-4-8">
+        <div class="headblock">
+          <h2 id="team-h">How I build with agents</h2>
+          <p class="lead">I use Claude Code daily: MCP servers, hooks, skills, headless runs, scheduled routines and artifacts.</p>
+        </div>
+        <div>
+          <p class="team__intro">The SteadySetup rebuild runs as a small agent team.</p>
+          <ol class="trail trail--team">
+            <li><h3>Overseer</h3><p>A lead Claude session plans, briefs, reviews and tests.</p></li>
+            <li><h3>Helpers</h3><p>One piece per helper. Sonnet takes mechanical tasks a few at a time; Opus builds.</p></li>
+            <li><h3>Handoff</h3><p>At a measured 50% context, a fresh session takes over and checks the work first.</p></li>
+          </ol>
+          <a class="repo panel" href="https://github.com/VitalLandscaping/claude-relay">
+            <span class="repo__name">claude-relay</span>
+            <span class="repo__what">Open source: the context hook, the handoff protocol and a Codex second-opinion skill.</span>
+            <span class="repo__url measured">github.com/VitalLandscaping/claude-relay</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" aria-labelledby="before-h">
+    <div class="container">
+      <div class="before">
+        <h2 id="before-h">Before software</h2>
+        <dl class="before__rows">
+          <div><dt>Reedefine Landscaping</dt><dd>My landscaping business in Bellevue, WA, since June 2019: about $4,000 a month on about 25 hours a week.</dd></div>
+          <div><dt>Sigma Nu</dt><dd>Social chair at Arizona, managing about $45K of chapter funds.</dd></div>
+          <div><dt>Spanish</dt><dd>Fluent, from K-12 immersion.</dd></div>
+        </dl>
+      </div>
+      <div class="contact">
+        <a class="contact__mail" href="mailto:hudsonzreed@outlook.com">hudsonzreed@outlook.com</a>
+        <p><a class="link" href="https://github.com/VitalLandscaping">github.com/VitalLandscaping</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
